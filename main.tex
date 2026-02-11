@@ -1,0 +1,148 @@
+\documentclass[12pt,a4paper]{article}
+
+% -------------------- PACKAGES --------------------
+\usepackage[a4paper,top=0.8cm,bottom=1.2cm,left=1.2cm,right=1.2cm]{geometry}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage{hyperref}
+\usepackage{xcolor}
+\usepackage{fontawesome5}
+
+\hypersetup{
+    colorlinks=true,
+    urlcolor=blue,
+}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{2pt}
+
+% -------------------- SECTION FORMAT --------------------
+\titleformat{\section}
+  {\large\bfseries}
+  {}
+  {0em}
+  {}[\vspace{-2pt}\titlerule]
+
+\titlespacing*{\section}{0pt}{6pt}{6pt}
+
+% -------------------- CUSTOM COMMANDS --------------------
+\newcommand{\resumeItem}[1]{
+  \item\small{#1}
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \textbf{#1} \hfill #2 \\
+  \textit{#3} \hfill \textit{#4}
+}
+
+% -------------------- DOCUMENT --------------------
+\begin{document}
+
+\pagestyle{empty}
+
+% -------------------- HEADER --------------------
+\vspace*{-1.2cm}
+
+\begin{center}
+    {\Large \textbf{Anish Dey}} \\
+    Software Engineer | Bangalore, India \\
+
+    \faPhone\ +91-9734612661 \quad
+    \faEnvelope\ adanishdey59@gmail.com \quad
+    \faLinkedin\ https://www.linkedin.com/in/anishd-py/ \quad
+\end{center}
+
+\vspace{-10pt}
+
+% -------------------- SKILLS --------------------
+\section*{Technical Skills}
+
+% \begin{tabular}{p{0.48\textwidth} p{0.48\textwidth}}
+
+Python, SQL, JavaScript, Flask, FastAPI, LangChain &
+Azure, GCP, Docker, Kubernetes, Azure DevOps,
+PySpark, Azure Synapse, Cosmos DB, Git &
+Machine Learning, LLMs, OpenAI, FB Prophet, Postman \\
+
+% \end{tabular}
+
+% -------------------- EXPERIENCE --------------------
+\section*{Professional Experience}
+
+\resumeSubheading
+{EY Parthenon}{Bangalore, India}
+{Software Engineer}{Aug 2023 -- Present}
+
+\begin{itemize}[leftmargin=*,noitemsep,topsep=2pt]
+
+\item \textbf{Key Projects:}
+
+  \begin{itemize}[leftmargin=1.2em,noitemsep,topsep=2pt]
+
+  \item \textbf{CSiBot (OT Cybersecurity Platform)}
+\begin{itemize}[leftmargin=1em,noitemsep]
+\item Built GCP-based pipelines for OT log ingestion, event correlation, and anomaly detection.
+\item Developed real-time security analytics and compliance monitoring.
+\item Enabled automated mitigation recommendations to improve security posture.
+\item Technologies: Python, SQL, ML, GCP.
+\end{itemize}
+
+\item \textbf{EYQ Report Assistant / Contract Analyzer (GenAI)}
+\begin{itemize}[leftmargin=1em,noitemsep]
+\item Developed GenAI-powered platform for supplier contract analysis.
+\item Integrated Azure OpenAI for real-time insight extraction.
+\item Automated questionnaire response generation.
+\item Improved contract review efficiency and accuracy.
+\item Technologies: Python, SQL, LLMs, OpenAI, Azure, Docker, Kubernetes.
+\end{itemize}
+
+\item \textbf{Trade Promotion Optimization (TPO)}
+\begin{itemize}[leftmargin=1em,noitemsep]
+\item Integrated scalable TPO solution with KPI dashboards.
+\item Designed end-to-end data pipelines in Azure Synapse and Azure SQL DB.
+\item Built metadata-driven framework reducing development time.
+\item Enhanced promotional effectiveness analytics.
+\item Technologies: Python, PySpark, Azure Synapse, Big Data.
+\end{itemize}
+\end{itemize}
+\end{itemize}
+
+\vspace{4pt}
+
+\resumeSubheading
+{Accenture}{Remote}
+{Software Engineering Intern}{Apr 2023 -- Jul 2023}
+
+\begin{itemize}[leftmargin=*,noitemsep,topsep=2pt]
+
+\resumeItem{Performed API security testing using Burp Suite; identified 10+ OWASP vulnerabilities.}
+
+\resumeItem{Reduced audit risk score by 30\% through remediation collaboration.}
+
+\resumeItem{Created API security documentation and standards.}
+
+\end{itemize}
+
+\vspace{4pt}
+
+\resumeSubheading
+{HighRadius}{Odisha, India}
+{AI/ML Engineering Intern}{Aug 2022 -- Feb 2023}
+
+\begin{itemize}[leftmargin=*,noitemsep,topsep=2pt]
+
+\resumeItem{Processed 10M+ financial records for ML training using Python and SQL.}
+
+\resumeItem{Improved model accuracy by 7\% via automated feature engineering.}
+
+\resumeItem{Built demand forecasting models using FB Prophet.}
+
+\end{itemize}
+
+% -------------------- EDUCATION --------------------
+\section*{Education}
+
+\textbf{Your University Name} \hfill Year \\
+Bachelor of Technology in Computer Science
+
+\end{document}
